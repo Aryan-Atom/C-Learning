@@ -1,0 +1,44 @@
+# Build folders
+bin/
+obj/
+
+# Visual Studio
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Rider
+.idea/
+
+# VS Code
+.vscode/*
+!.vscode/extensions.json
+
+# ASP.NET Core
+appsettings.Development.json
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# NuGet
+*.nupkg
+packages/
+
+# Test Results
+TestResults/
+
+# Entity Framework generated SQL scripts (optional)
+*.sql
+
+# Publish output
+publish/
+
+# Temporary files
+*.tmp
+*.temp
